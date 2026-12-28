@@ -1,6 +1,7 @@
 // Boost make.fun's newest posts on X — entry program.
 // Validates POSTS.json (1-4 public X post addresses, one account)
 // and copies it byte for byte to the output directory.
+// The posts themselves are the entry; this program only hands them in.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
